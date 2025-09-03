@@ -1,0 +1,43 @@
+{
+  "name": "agentic-shield-sonic",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:agent": "mastra dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^1.0.0",
+    "@browserbasehq/stagehand": "^1.14.0",
+    "@heroicons/react": "^2.2.0",
+    "@libsql/client": "^0.15.10",
+    "@mastra/client-js": "0.10.9",
+    "@mastra/core": "0.10.15",
+    "@mastra/libsql": "0.11.0",
+    "@mastra/mcp": "^0.10.9",
+    "@mastra/memory": "0.11.1",
+    "alchemy-sdk": "^3.6.3",
+    "ethers": "^6.15.0",
+    "libsql": "^0.5.13",
+    "mastra": "0.10.10",
+    "next": "15.5.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-markdown": "^10.1.0",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.2",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
